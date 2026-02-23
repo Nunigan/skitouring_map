@@ -1,0 +1,24 @@
+[project]
+name = "skitouring-map"
+version = "0.1.0"
+description = "Compute and render Switzerland steepness map from SwissTopo DEM in Python"
+readme = "README.md"
+authors = [
+    { name = "Michael Schmid", email = "michael.schmid2@ost.ch" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "dash>=2.18.0",
+    "numpy>=2.2.0",
+    "pillow>=11.0.0",
+    "plotly>=5.24.0",
+    "pyproj>=3.7.0",
+]
+
+[project.scripts]
+skitouring-map = "skitouring_map.main:main"
+skitouring-map-dash = "skitouring_map.dash_app:main"
+
+[build-system]
+requires = ["uv_build>=0.9.27,<0.10.0"]
+build-backend = "uv_build"
